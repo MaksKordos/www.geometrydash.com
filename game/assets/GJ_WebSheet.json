@@ -1,7 +1,7 @@
 {
 	"textures": [
 		{
-			"image": "GJ_WebSheet.png",
+			"image": "https://cdn.jsdelivr.net/gh/MaksKordos/www.geometrydash.com@main/game/assets/GJ_WebSheet.png",
 			"format": "RGBA8888",
 			"size": {
 				"w": 1046,
